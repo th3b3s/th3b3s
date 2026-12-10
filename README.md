@@ -38,4 +38,10 @@ YgCVUXnxqpytgPdHbkzlQuWriwM=
 =pR7a
 
 -----END PGP PUBLIC KEY BLOCK----- 
+
+Sincerely, 
+
+-thebes
+
+12/10/2026
 </details> </sub>
