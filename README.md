@@ -2,7 +2,7 @@
 
 Im just some random gal who does homelab stuff, and electric motorcycle stuff, and sysadmin stuff, and occasional motor control/inverter stuff...all whilst pretending to know how to do any of this and being a wannabe college student...
 
-Ive done various things over the years from selfhosting a lot of personal infrastructure to writing a custom de and windowing system to designing and building custom 3d printers and roleplaying as a security researcher, but none of that is particularly impressive... In addition to this and a bunch of other random projects, youve also very likely seen some of my work/work that I had a hand in, but I am currently not at a liberty to disclose involvement in most of it ;) 
+Ive done various things over the years from selfhosting a lot of personal infrastructure and writing a custom de and windowing system to designing and building custom 3d printers and roleplaying as a security researcher, but none of that is particularly impressive... In addition to this and a bunch of other random projects, youve also very likely seen some of my work/work that I had a hand in, but I am currently not at a liberty to disclose involvement in most of it ;) 
 
 These days I mostly work with powertrain systems, light electric vehicles, and by extension everything that goes into that. Ive designed/built/worked on traction packs, inverters, battery management systems, and charging systems, as well as reverse engineered/tinkered a *lot* with zero motorcycles (and a few energicas). 
 
